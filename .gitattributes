@@ -1,0 +1,4 @@
+*.kt linguist-language=Kotlin
+build/ linguist-vendored
+public/ linguist-vendored
+.gradle/ linguist-vendored
