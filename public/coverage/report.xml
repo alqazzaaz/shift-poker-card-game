@@ -1,0 +1,481 @@
+<?xml version="1.0" ?>
+<report name="Intellij Coverage Report">
+<package name="service">
+<class name="service/AbstractRefreshingService" sourcefilename="AbstractRefreshingService.kt">
+<method name="&lt;init&gt;" desc="()V">
+<counter type="INSTRUCTION" missed="0" covered="8"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="2"/>
+</method>
+<method name="onAllRefreshables" desc="(Lkotlin/jvm/functions/Function1;)V">
+<counter type="INSTRUCTION" missed="0" covered="10"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="addRefreshable" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="0" covered="6"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="0" covered="24"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="4"/>
+<counter type="METHOD" missed="0" covered="3"/>
+</class>
+<class name="service/GameService" sourcefilename="GameService.kt">
+<method name="valueCounts" desc="(Ljava/util/List;)Ljava/util/List;">
+<counter type="INSTRUCTION" missed="0" covered="45"/>
+<counter type="BRANCH" missed="0" covered="4"/>
+<counter type="LINE" missed="0" covered="4"/>
+</method>
+<method name="isSequence" desc="(Ljava/util/List;)Z">
+<counter type="INSTRUCTION" missed="28" covered="65"/>
+<counter type="BRANCH" missed="8" covered="8"/>
+<counter type="LINE" missed="3" covered="8"/>
+</method>
+<method name="isRoyalFlush" desc="(Ljava/util/List;)Z">
+<counter type="INSTRUCTION" missed="0" covered="31"/>
+<counter type="BRANCH" missed="1" covered="5"/>
+<counter type="LINE" missed="0" covered="2"/>
+</method>
+<method name="startGame" desc="(Ljava/util/List;I)V">
+<counter type="INSTRUCTION" missed="1" covered="195"/>
+<counter type="BRANCH" missed="2" covered="18"/>
+<counter type="LINE" missed="0" covered="23"/>
+</method>
+<method name="nextPlayer" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="23"/>
+<counter type="BRANCH" missed="1" covered="1"/>
+<counter type="LINE" missed="0" covered="4"/>
+</method>
+<method name="&lt;init&gt;" desc="(Lservice/RootService;)V">
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="nextAction" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="80"/>
+<counter type="BRANCH" missed="1" covered="5"/>
+<counter type="LINE" missed="0" covered="14"/>
+</method>
+<method name="score" desc="()V">
+<counter type="INSTRUCTION" missed="21" covered="182"/>
+<counter type="BRANCH" missed="8" covered="14"/>
+<counter type="LINE" missed="0" covered="18"/>
+</method>
+<method name="refillDrawStack" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="41"/>
+<counter type="BRANCH" missed="1" covered="5"/>
+<counter type="LINE" missed="0" covered="6"/>
+</method>
+<method name="isFlush" desc="(Ljava/util/List;)Z">
+<counter type="INSTRUCTION" missed="0" covered="16"/>
+<counter type="BRANCH" missed="0" covered="2"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="77" covered="683"/>
+<counter type="BRANCH" missed="22" covered="62"/>
+<counter type="LINE" missed="3" covered="81"/>
+<counter type="METHOD" missed="0" covered="10"/>
+</class>
+<class name="service/GameService$nextPlayer$1" sourcefilename="GameService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/GameService$refillDrawStack$1" sourcefilename="GameService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/GameService$score$1" sourcefilename="GameService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="0" covered="4"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="0" covered="4"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+<counter type="METHOD" missed="0" covered="1"/>
+</class>
+<class name="service/GameService$startGame$2" sourcefilename="GameService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService" sourcefilename="PlayerActionService.kt">
+<method name="swapAll" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="67"/>
+<counter type="BRANCH" missed="1" covered="3"/>
+<counter type="LINE" missed="0" covered="10"/>
+</method>
+<method name="leftShift" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="71"/>
+<counter type="BRANCH" missed="1" covered="3"/>
+<counter type="LINE" missed="0" covered="10"/>
+</method>
+<method name="decrementActions" desc="()V">
+<counter type="INSTRUCTION" missed="33" covered="17"/>
+<counter type="BRANCH" missed="8" covered="2"/>
+<counter type="LINE" missed="4" covered="3"/>
+</method>
+<method name="rightShift" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="71"/>
+<counter type="BRANCH" missed="1" covered="3"/>
+<counter type="LINE" missed="0" covered="10"/>
+</method>
+<method name="swapOne" desc="(Lentity/CardPosition;Lentity/CardPosition;)V">
+<counter type="INSTRUCTION" missed="9" covered="52"/>
+<counter type="BRANCH" missed="1" covered="1"/>
+<counter type="LINE" missed="0" covered="9"/>
+</method>
+<method name="&lt;init&gt;" desc="(Lservice/RootService;)V">
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="pass" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="22"/>
+<counter type="BRANCH" missed="1" covered="1"/>
+<counter type="LINE" missed="0" covered="4"/>
+</method>
+<counter type="INSTRUCTION" missed="78" covered="305"/>
+<counter type="BRANCH" missed="13" covered="13"/>
+<counter type="LINE" missed="4" covered="47"/>
+<counter type="METHOD" missed="0" covered="7"/>
+</class>
+<class name="service/PlayerActionService$decrementActions$1" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$leftShift$1" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$leftShift$2" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$pass$1" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$rightShift$1" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$rightShift$2" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$swapAll$1" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$swapAll$2" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="6" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$swapOne$1" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/PlayerActionService$swapOne$2" sourcefilename="PlayerActionService.kt">
+<method name="invoke" desc="(Lservice/Refreshable;)V">
+<counter type="INSTRUCTION" missed="10" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="10" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="service/RootService" sourcefilename="RootService.kt">
+<method name="getGame" desc="()Lentity/ShiftPoker;">
+<counter type="INSTRUCTION" missed="0" covered="5"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="&lt;init&gt;" desc="()V">
+<counter type="INSTRUCTION" missed="0" covered="18"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="3"/>
+</method>
+<counter type="INSTRUCTION" missed="0" covered="23"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="4"/>
+<counter type="METHOD" missed="0" covered="2"/>
+</class>
+<sourcefile name="RootService.kt">
+<line nr="11" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="13" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="16" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="22" mi="0" ci="5" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="0" covered="23"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="4"/>
+</sourcefile>
+<sourcefile name="PlayerActionService.kt">
+<line nr="15" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="26" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="27" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="29" mi="0" ci="3" mb="1" cb="1"/>
+<line nr="30" mi="13" ci="0" mb="4" cb="0"/>
+<line nr="31" mi="2" ci="0" mb="2" cb="0"/>
+<line nr="32" mi="5" ci="0" mb="0" cb="0"/>
+<line nr="34" mi="4" ci="0" mb="0" cb="0"/>
+<line nr="34" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="46" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="47" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="49" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="50" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="52" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="53" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="55" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="55" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="56" mi="0" ci="9" mb="0" cb="0"/>
+<line nr="56" mi="10" ci="0" mb="0" cb="0"/>
+<line nr="57" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="65" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="66" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="68" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="69" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="71" mi="0" ci="10" mb="0" cb="2"/>
+<line nr="72" mi="0" ci="10" mb="0" cb="0"/>
+<line nr="73" mi="0" ci="11" mb="0" cb="0"/>
+<line nr="76" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="76" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="77" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="77" mi="6" ci="0" mb="0" cb="0"/>
+<line nr="78" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="85" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="86" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="88" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="88" mi="6" ci="0" mb="0" cb="0"/>
+<line nr="89" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="100" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="101" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="103" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="104" mi="0" ci="10" mb="0" cb="0"/>
+<line nr="105" mi="0" ci="10" mb="0" cb="0"/>
+<line nr="107" mi="0" ci="8" mb="0" cb="2"/>
+<line nr="109" mi="0" ci="9" mb="0" cb="0"/>
+<line nr="111" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="111" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="112" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="112" mi="6" ci="0" mb="0" cb="0"/>
+<line nr="113" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="124" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="125" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="127" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="128" mi="0" ci="10" mb="0" cb="0"/>
+<line nr="129" mi="0" ci="10" mb="0" cb="0"/>
+<line nr="131" mi="0" ci="8" mb="0" cb="2"/>
+<line nr="133" mi="0" ci="9" mb="0" cb="0"/>
+<line nr="135" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="135" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="136" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="136" mi="6" ci="0" mb="0" cb="0"/>
+<line nr="137" mi="0" ci="2" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="122" covered="305"/>
+<counter type="BRANCH" missed="13" covered="13"/>
+<counter type="LINE" missed="14" covered="47"/>
+</sourcefile>
+<sourcefile name="AbstractRefreshingService.kt">
+<line nr="8" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="9" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="17" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="26" mi="0" ci="10" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="0" covered="24"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="4"/>
+</sourcefile>
+<sourcefile name="GameService.kt">
+<line nr="17" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="28" mi="0" ci="23" mb="0" cb="6"/>
+<line nr="29" mi="0" ci="20" mb="0" cb="6"/>
+<line nr="30" mi="1" ci="15" mb="2" cb="2"/>
+<line nr="32" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="33" mi="0" ci="10" mb="0" cb="2"/>
+<line nr="34" mi="0" ci="10" mb="0" cb="2"/>
+<line nr="35" mi="0" ci="9" mb="0" cb="0"/>
+<line nr="38" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="40" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="41" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="42" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="43" mi="0" ci="15" mb="0" cb="0"/>
+<line nr="44" mi="0" ci="20" mb="0" cb="0"/>
+<line nr="48" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="50" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="51" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="52" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="54" mi="0" ci="6" mb="0" cb="0"/>
+<line nr="55" mi="0" ci="3" mb="0" cb="0"/>
+<line nr="56" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="57" mi="0" ci="9" mb="0" cb="0"/>
+<line nr="59" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="60" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="60" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="71" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="73" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="75" mi="0" ci="3" mb="0" cb="2"/>
+<line nr="76" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="80" mi="0" ci="5" mb="0" cb="2"/>
+<line nr="81" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="85" mi="0" ci="19" mb="0" cb="0"/>
+<line nr="86" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="87" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="88" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="89" mi="0" ci="3" mb="0" cb="0"/>
+<line nr="90" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="91" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="92" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="99" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="100" mi="0" ci="10" mb="0" cb="0"/>
+<line nr="101" mi="0" ci="3" mb="0" cb="0"/>
+<line nr="102" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="102" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="110" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="111" mi="0" ci="18" mb="0" cb="4"/>
+<line nr="113" mi="0" ci="3" mb="0" cb="0"/>
+<line nr="114" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="115" mi="0" ci="3" mb="0" cb="0"/>
+<line nr="117" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="117" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="127" mi="0" ci="16" mb="0" cb="2"/>
+<line nr="137" mi="0" ci="13" mb="0" cb="0"/>
+<line nr="140" mi="0" ci="13" mb="0" cb="2"/>
+<line nr="141" mi="0" ci="8" mb="1" cb="1"/>
+<line nr="142" mi="8" ci="0" mb="2" cb="0"/>
+<line nr="143" mi="8" ci="0" mb="2" cb="0"/>
+<line nr="144" mi="11" ci="0" mb="2" cb="0"/>
+<line nr="146" mi="1" ci="2" mb="1" cb="1"/>
+<line nr="148" mi="0" ci="12" mb="0" cb="2"/>
+<line nr="149" mi="0" ci="15" mb="0" cb="2"/>
+<line nr="150" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="153" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="163" mi="0" ci="13" mb="0" cb="0"/>
+<line nr="164" mi="0" ci="18" mb="1" cb="5"/>
+<line nr="175" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="176" mi="0" ci="10" mb="0" cb="2"/>
+<line nr="177" mi="0" ci="26" mb="0" cb="2"/>
+<line nr="179" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="191" mi="9" ci="6" mb="1" cb="1"/>
+<line nr="193" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="194" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="195" mi="0" ci="4" mb="0" cb="0"/>
+<line nr="197" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="198" mi="0" ci="6" mb="0" cb="2"/>
+<line nr="199" mi="0" ci="10" mb="1" cb="3"/>
+<line nr="200" mi="0" ci="20" mb="0" cb="2"/>
+<line nr="201" mi="2" ci="18" mb="1" cb="1"/>
+<line nr="202" mi="2" ci="4" mb="1" cb="1"/>
+<line nr="203" mi="2" ci="4" mb="1" cb="1"/>
+<line nr="204" mi="2" ci="23" mb="1" cb="1"/>
+<line nr="205" mi="2" ci="23" mb="1" cb="1"/>
+<line nr="206" mi="2" ci="28" mb="1" cb="1"/>
+<line nr="207" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="210" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="211" mi="0" ci="3" mb="0" cb="0"/>
+<line nr="213" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="213" mi="0" ci="4" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="83" covered="687"/>
+<counter type="BRANCH" missed="22" covered="62"/>
+<counter type="LINE" missed="6" covered="82"/>
+</sourcefile>
+<counter type="INSTRUCTION" missed="205" covered="1039"/>
+<counter type="BRANCH" missed="35" covered="75"/>
+<counter type="LINE" missed="20" covered="137"/>
+<counter type="METHOD" missed="13" covered="23"/>
+<counter type="CLASS" missed="13" covered="5"/>
+</package>
+<counter type="INSTRUCTION" missed="205" covered="1039"/>
+<counter type="BRANCH" missed="35" covered="75"/>
+<counter type="LINE" missed="20" covered="137"/>
+<counter type="METHOD" missed="13" covered="23"/>
+<counter type="CLASS" missed="13" covered="5"/>
+</report>
+

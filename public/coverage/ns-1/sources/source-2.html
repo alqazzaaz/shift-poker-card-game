@@ -1,0 +1,481 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <title>Coverage Report > GameService</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">service</a>
+</div>
+
+<h1>Coverage Summary for Class: GameService (service)</h1>
+
+<table class="coverageStats">
+
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+<th class="coverageStat 
+">
+  Instruction, %
+</th>
+</tr>
+<tr>
+  <td class="name">GameService</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (10/10)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    73.8%
+  </span>
+  <span class="absValue">
+    (62/84)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    96.4%
+  </span>
+  <span class="absValue">
+    (81/84)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    89.9%
+  </span>
+  <span class="absValue">
+    (683/760)
+  </span>
+</td>
+</tr>
+  <tr>
+    <td class="name">GameService$nextPlayer$1</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+    <td class="coverageStat"/>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/2)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">GameService$refillDrawStack$1</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+    <td class="coverageStat"/>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/2)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">GameService$score$$inlined$sortedByDescending$1</td>
+    <td class="coverageStat"/>
+  </tr>
+  <tr>
+    <td class="name">GameService$score$1</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+    <td class="coverageStat"/>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (4/4)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">GameService$startGame$2</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+    <td class="coverageStat"/>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/2)
+  </span>
+</td>
+  </tr>
+<tr>
+  <td class="name"><strong>Total</strong></td>
+<td class="coverageStat">
+  <span class="percent">
+    78.6%
+  </span>
+  <span class="absValue">
+    (11/14)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    73.8%
+  </span>
+  <span class="absValue">
+    (62/84)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    93.2%
+  </span>
+  <span class="absValue">
+    (82/88)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    89.2%
+  </span>
+  <span class="absValue">
+    (687/770)
+  </span>
+</td>
+</tr>
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package service
+&nbsp;
+&nbsp;import entity.Card
+&nbsp;import entity.ShiftPoker
+&nbsp;import entity.CardSuit
+&nbsp;import entity.CardValue
+&nbsp;import entity.Player
+&nbsp;
+&nbsp;/**
+&nbsp; * Service responsible for managing the overall game flow.
+&nbsp; *
+&nbsp; * Handles game initialization, round and turn progression,
+&nbsp; * draw pile refills and final score calculation.
+&nbsp; *
+&nbsp; * @property rootService Reference to the [RootService] to access shared game state.
+&nbsp; */
+<b class="fc">&nbsp;class GameService(private val rootService: RootService) : AbstractRefreshingService() {</b>
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Creates and starts a new game with the given player names and number of rounds.
+&nbsp;     * Builds and shuffles a full card deck, deals 2 hand cards and 3 open cards
+&nbsp;     * to each player, sets up the flop with 3 cards, and puts remaining cards on the draw pile.
+&nbsp;     *
+&nbsp;     * @param playerNames List of player names, must contain 2 to 4 names.
+&nbsp;     * @param rounds Number of rounds to play, must be between 2 and 7.
+&nbsp;     */
+&nbsp;    fun startGame(playerNames: List&lt;String&gt;, rounds: Int) {
+<b class="fc">&nbsp;        require(playerNames.size in 2..4)</b>
+<b class="fc">&nbsp;        require(rounds in 2..7)</b>
+<b class="pc">&nbsp;        check(rootService.game == null) { &quot;Game already running&quot; }</b>
+&nbsp;
+<b class="fc">&nbsp;        val deck = mutableListOf&lt;Card&gt;()</b>
+<b class="fc">&nbsp;        for (suit in CardSuit.entries) {</b>
+<b class="fc">&nbsp;            for(value in CardValue.entries) {</b>
+<b class="fc">&nbsp;                deck.add(Card(suit, value))</b>
+&nbsp;            }
+&nbsp;        }
+<b class="fc">&nbsp;        deck.shuffle()</b>
+&nbsp;
+<b class="fc">&nbsp;        val players = playerNames.map { name -&gt;</b>
+<b class="fc">&nbsp;            Player(</b>
+<b class="fc">&nbsp;                name = name,</b>
+<b class="fc">&nbsp;                handCards = listOf(deck.removeFirst(), deck.removeFirst()),</b>
+<b class="fc">&nbsp;                openCards = mutableListOf(deck.removeFirst(), deck.removeFirst(), deck.removeFirst())</b>
+&nbsp;            )
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        val game = ShiftPoker(rounds, players)</b>
+&nbsp;
+<b class="fc">&nbsp;        game.flop.add(deck.removeFirst())</b>
+<b class="fc">&nbsp;        game.flop.add(deck.removeFirst())</b>
+<b class="fc">&nbsp;        game.flop.add(deck.removeFirst())</b>
+&nbsp;
+<b class="fc">&nbsp;        game.drawPile.addAll(deck)</b>
+<b class="fc">&nbsp;        game.actionsLeft = 2</b>
+<b class="fc">&nbsp;        game.turnsLeft   = players.size</b>
+<b class="fc">&nbsp;        game.currentPlayerIndex = (0 until players.size).random()</b>
+&nbsp;
+<b class="fc">&nbsp;        rootService.game = game</b>
+<b class="pc">&nbsp;        onAllRefreshables { refreshAfterStartGame() }</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Called by the view after a player has confirmed the player switch cover screen.
+&nbsp;     * This method decrements [ShiftPoker.turnsLeft] by 1.
+&nbsp;     * If there are still players left in the current round, moves to the next player.
+&nbsp;     * If all players have finished their turn, starts a new round.
+&nbsp;     * If all rounds are played, calls [score] which ends the game and shows the final scores.
+&nbsp;     */
+&nbsp;    fun nextAction() {
+<b class="pc">&nbsp;        val game = checkNotNull(rootService.game)</b>
+&nbsp;
+<b class="fc">&nbsp;        game.turnsLeft--</b>
+&nbsp;
+<b class="fc">&nbsp;        if (game.turnsLeft &gt; 0) {</b>
+<b class="fc">&nbsp;            nextPlayer()</b>
+&nbsp;            return
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        if (game.rounds - 1 &lt;= 0) {</b>
+<b class="fc">&nbsp;            score()</b>
+&nbsp;            return
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        rootService.game = ShiftPoker(game.rounds - 1, game.players).also { next -&gt;</b>
+<b class="fc">&nbsp;            next.drawPile.addAll(game.drawPile)</b>
+<b class="fc">&nbsp;            next.discardPile.addAll(game.discardPile)</b>
+<b class="fc">&nbsp;            next.flop.addAll(game.flop)</b>
+<b class="fc">&nbsp;            next.actionsLeft       = 2</b>
+<b class="fc">&nbsp;            next.turnsLeft         = game.players.size</b>
+<b class="fc">&nbsp;            next.currentPlayerIndex = game.currentPlayerIndex</b>
+<b class="fc">&nbsp;        }</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Advances to the next player and resets the action counter to 2.
+&nbsp;     */
+&nbsp;    fun nextPlayer() {
+<b class="pc">&nbsp;        val game = checkNotNull(rootService.game)</b>
+<b class="fc">&nbsp;        game.currentPlayerIndex = (game.currentPlayerIndex + 1) % game.players.size</b>
+<b class="fc">&nbsp;        game.actionsLeft = 2</b>
+<b class="pc">&nbsp;        onAllRefreshables { refreshAfterNextPlayer() }</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Refills the draw pile from the discard pile when it is empty.
+&nbsp;     * The discard pile is shuffled and becomes the new draw pile.
+&nbsp;     */
+&nbsp;    fun refillDrawStack() {
+<b class="pc">&nbsp;        val game = checkNotNull(rootService.game)</b>
+<b class="fc">&nbsp;        require(game.discardPile.isNotEmpty())</b>
+&nbsp;
+<b class="fc">&nbsp;        game.discardPile.shuffle()</b>
+<b class="fc">&nbsp;        game.drawPile.addAll(game.discardPile)</b>
+<b class="fc">&nbsp;        game.discardPile.clear()</b>
+&nbsp;
+<b class="pc">&nbsp;        onAllRefreshables { refreshAfterRefillDrawStack() }</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Checks if all cards in the given hand have the same suit.
+&nbsp;     *
+&nbsp;     * @param hand the list of 5 cards to check.
+&nbsp;     * @return true if all cards have the same suit, false otherwise.
+&nbsp;     */
+&nbsp;    private fun isFlush(hand: List&lt;Card&gt;): Boolean {
+<b class="fc">&nbsp;        return hand.map { it.suit }.distinct().size == 1</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Checks if all cards in the given hand form a consecutive sequence.
+&nbsp;     *
+&nbsp;     * @param hand the list of 5 cards to check.
+&nbsp;     * @return true if all cards are consecutive, false otherwise.
+&nbsp;     */
+&nbsp;    private fun isSequence(hand: List&lt;Card&gt;): Boolean {
+<b class="fc">&nbsp;        val sortedOrdinals = hand.map { it.value.ordinal }.sorted()</b>
+&nbsp;
+&nbsp;        // check for A, 2, 3, 4, 5
+<b class="fc">&nbsp;        val isLowStraight = hand.any { it.value == CardValue.ACE } &amp;&amp;</b>
+<b class="pc">&nbsp;                sortedOrdinals[0] == CardValue.TWO.ordinal &amp;&amp;</b>
+<b class="nc">&nbsp;                sortedOrdinals[1] == CardValue.THREE.ordinal &amp;&amp;</b>
+<b class="nc">&nbsp;                sortedOrdinals[2] == CardValue.FOUR.ordinal &amp;&amp;</b>
+<b class="nc">&nbsp;                sortedOrdinals[3] == CardValue.FIVE.ordinal</b>
+&nbsp;
+<b class="pc">&nbsp;        if (isLowStraight) return true</b>
+&nbsp;
+<b class="fc">&nbsp;        for (i in 0 until sortedOrdinals.size - 1) {</b>
+<b class="fc">&nbsp;            if (sortedOrdinals[i+1] - sortedOrdinals[i] != 1) {</b>
+<b class="fc">&nbsp;                return false</b>
+&nbsp;            }
+&nbsp;        }
+<b class="fc">&nbsp;        return true</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Checks if the given hand is a Royal Flush (10, J, Q, K, A of the same suit).
+&nbsp;     *
+&nbsp;     * @param hand the list of 5 cards to check.
+&nbsp;     * @return true if the hand is a Royal Flush, false otherwise.
+&nbsp;     */
+&nbsp;    private fun isRoyalFlush(hand: List&lt;Card&gt;): Boolean {
+<b class="fc">&nbsp;        val sortedOrdinals = hand.map { it.value.ordinal }.sorted()</b>
+<b class="pc">&nbsp;        return isFlush(hand) &amp;&amp; isSequence(hand) &amp;&amp; sortedOrdinals.first() == CardValue.TEN.ordinal</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Counts how many cards share the same value and returns the counts sorted descending.
+&nbsp;     * For example a Full House returns [3, 2], a Two Pair returns [2, 2, 1].
+&nbsp;     *
+&nbsp;     * @param hand the list of 5 cards to check.
+&nbsp;     * @return list of counts sorted descending.
+&nbsp;     */
+&nbsp;    private fun valueCounts(hand: List&lt;Card&gt;): List&lt;Int&gt; {
+<b class="fc">&nbsp;        val valueCounts = mutableMapOf&lt;CardValue, Int&gt;()</b>
+<b class="fc">&nbsp;        for (card in hand) {</b>
+<b class="fc">&nbsp;            valueCounts[card.value] = (valueCounts[card.value] ?: 0) + 1</b>
+&nbsp;        }
+<b class="fc">&nbsp;        return valueCounts.values.sortedDescending()</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /**
+&nbsp;     * Ends the game and calculates the poker hand rank for each player and notifies all refreshables.
+&nbsp;     * Ties are not broken, equal hand categories always count as a draw.
+&nbsp;     *
+&nbsp;     * Hand rankings: 8 = Royal Flush, 7 = Straight Flush, 6 = Four of a Kind,
+&nbsp;     * 5 = Full House, 4 = Flush, 3 = Straight, 2 = Three of a Kind,
+&nbsp;     * 1 = Two Pair, 0 = One Pair, -1 = High Card
+&nbsp;     */
+&nbsp;    private fun score() {
+<b class="pc">&nbsp;        val game = checkNotNull(rootService.game)</b>
+&nbsp;
+<b class="fc">&nbsp;        val playerScores: List&lt;Pair&lt;Int, Player&gt;&gt; = game.players.map { player -&gt;</b>
+<b class="fc">&nbsp;            val hand = player.handCards + player.openCards</b>
+<b class="fc">&nbsp;            val counts = valueCounts(hand)</b>
+&nbsp;
+<b class="fc">&nbsp;            val rank = when {</b>
+<b class="fc">&nbsp;                isRoyalFlush(hand)                       -&gt; 8 // Royal Flush:       10, J, Q, K, A same suit</b>
+<b class="pc">&nbsp;                isFlush(hand) &amp;&amp; isSequence(hand)        -&gt; 7 // Straight Flush:    5 consecutive cards same suit</b>
+<b class="fc">&nbsp;                counts == listOf(4, 1)                   -&gt; 6 // Four of a Kind:    4 cards same value</b>
+<b class="pc">&nbsp;                counts == listOf(3, 2)                   -&gt; 5 // Full House:        3 of a kind + 1 pair</b>
+<b class="pc">&nbsp;                isFlush(hand)                            -&gt; 4 // Flush:             5 cards same suit</b>
+<b class="pc">&nbsp;                isSequence(hand)                         -&gt; 3 // Straight:          5 consecutive cards</b>
+<b class="pc">&nbsp;                counts == listOf(3, 1, 1)                -&gt; 2 // Three of a Kind:   3 cards same value</b>
+<b class="pc">&nbsp;                counts == listOf(2, 2, 1)                -&gt; 1 // Two Pair</b>
+<b class="pc">&nbsp;                counts == listOf(2, 1, 1, 1)             -&gt; 0 // One Pair</b>
+<b class="fc">&nbsp;                else                                     -&gt; -1 // High Card:        no combination</b>
+&nbsp;            }
+&nbsp;
+<b class="fc">&nbsp;            Pair(rank, player)</b>
+<b class="fc">&nbsp;        }.sortedByDescending { it.first }</b>
+&nbsp;
+<b class="fc">&nbsp;        onAllRefreshables { refreshAfterScore(playerScores) }</b>
+&nbsp;    }
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-03-05 12:27</div>
+</div>
+</body>
+</html>
